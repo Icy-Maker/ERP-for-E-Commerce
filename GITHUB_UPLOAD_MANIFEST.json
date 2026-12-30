@@ -1,0 +1,16 @@
+{
+  "note": "This archive is for source control. Use the existing deployment archive for a runnable local package.",
+  "package": "VC-ERP DEMO GitHub source upload",
+  "excluded": [
+    "node_modules",
+    "frontend/dist",
+    "tools/**/bin",
+    "tools/**/obj",
+    "SQLite databases",
+    "runtime keys",
+    "runtime backups",
+    "local configuration",
+    "logs"
+  ],
+  "generatedAt": "2026-12-29T09:21:20Z"
+}

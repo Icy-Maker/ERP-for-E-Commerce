@@ -1,0 +1,37 @@
+# Local configuration and secrets
+config/*local.json
+runtime/backend/appsettings.Vcs.local.json
+runtime/backend/vcs12-data/
+runtime/backend/keys/
+runtime/backend/*.db*
+runtime/backend/*.sqlite*
+runtime/backend/*.dll
+runtime/backend/*.exe
+runtime/backend/*.pdb
+runtime/backend/*.so
+runtime/backend/*.deps.json
+runtime/backend/*.runtimeconfig.json
+runtime/backend/*.staticwebassets.*
+runtime/backend/runtimes/
+runtime/backups/
+runtime/migration-backups/
+
+# Runtime logs and local caches
+logs/
+.npm-cache/
+
+# Frontend dependencies and generated output
+frontend/node_modules/
+frontend/dist/
+
+# .NET build output
+tools/**/bin/
+tools/**/obj/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
